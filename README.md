@@ -39,3 +39,8 @@ Once  I get to the "driver file details" dialog box I can see the the specific s
 
 Next, I open my command prompt (running it as the administrator) and use 'Ipconfig/all' By executing the command, the network configuration of the device is displayed. The device’s IP address is displayed as 172.16.0.10, and the physical address (AKA MAC Address) is also displayed. The MAC Address is associated with the specific NIC. A MAC address is a unique hexadecimal combination that is used to identify the NIC. Different hardware vendors have different combinations on how these MAC addresses are compiled.
 <img width="868" height="528" alt="Screenshot 2026-12-27 at 7 58 57 PM" src="https://github.com/user-attachments/assets/4b482606-b1d3-4bf4-9b83-7b6ac681c4a2" />
+
+After using 'Ipconfig/all' I then use the command 'arp -a' in the same command line because The Address Resolution Protocol (ARP) resolves IP addresses to MAC addresses. To facilitate network communication, an IP address needs to be assigned to the network adapter. The IP address is then allocated to the MAC address, ensuring communication to other network devices. A MAC Address functions on the Data-link layer of the OSI model.
+
+<img width="465" height="341" alt="Screenshot 2026-12-27 at 8 08 05 PM" src="https://github.com/user-attachments/assets/0e069798-867a-4169-90b1-22f053ac80f6" />
+
