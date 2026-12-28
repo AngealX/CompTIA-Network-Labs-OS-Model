@@ -1,7 +1,7 @@
 # CompTIA-Network-Labs-OSI-Model
 Hands-on CompTIA Network+ home lab series documenting my transition from theory to practical implementation. Starting with applied OSI model packet analysis and layered troubleshooting, with ongoing labs in routing, switching, and network security.
 
-<h3>Part 1: Identify the Network Components Associated with the Physical layer</h3>
+<h3>Part 1: Identifying the Network Components Associated with the Physical layer</h3>
 
 
 First, I open "Open Network and Internet settings"
@@ -24,4 +24,4 @@ In the drop down menu, under property,  I will need to go to scroll down the men
 SIDE NOTE: you may notice the "machines" names are "Microsoft Hyper-V Network Adapter#3 Properties" in my screenshots; that's because The devices that are used in my labs are virtual machines using a virtual network adapter. On a physical machine, the adapter's name will differ because it will be a physical adapter that will be in use.
 
 
-<h3>Part2: Identify the Data-Link Components of the OSI Model</h3>
+<h3>Part2: Identifying the Data-Link Components of the OSI Model</h3>
