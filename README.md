@@ -24,4 +24,4 @@ In the drop down menu, under property,  I will need to go to scroll down the men
 SIDE NOTE: you may notice the "machines" names are "Microsoft Hyper-V Network Adapter#3 Properties" in my screenshots; that's because The devices that are used in my labs are virtual machines using a virtual network adapter. On a physical machine, the adapter's name will differ because it will be a physical adapter that will be in use.
 
 
-<h4>Part2: Identify the Data-Link Components of the OSI Model</h4>
+<h3>Part2: Identify the Data-Link Components of the OSI Model</h3>
