@@ -47,7 +47,6 @@ After using 'Ipconfig/all' I then use the command 'arp -a' in the same command l
 <h3>Part3: Identifying the Components Associated with the Network Layer of the OSI Model</h3>
 
 
-
 The network components that are associated with the Network layer of the OSI model consists of the following:
 
 - IP address
@@ -70,4 +69,7 @@ Used the 'ping 172.16.0.12' command to verify that it can communicate with anoth
 <img width="536" height="327" alt="Screenshot 2026-12-27 at 8 36 18 PM" src="https://github.com/user-attachments/assets/af1ac9bf-9689-4af1-a31b-633581259441" />
 
 ------------------------------------------------------------------------------------------
+<h3>Part4: Identifying Components of the Transport Layer of the OSI Model</h3>
 
+After running the command 'netstat -ps tcp', the different TCP connections to the VM  device are displayed, including the connections' statistics. The different ports that these TCP connections use are also displayed. This information can be used for troubleshooting and determining which remote devices are connected to the local device. TCP connections are connection-oriented, which means that it includes error checking.
+<img width="507" height="644" alt="Screenshot 2026-12-27 at 8 44 03 PM" src="https://github.com/user-attachments/assets/7ec09229-6f3a-45f0-b36d-8cb4a13bdc1f" />
