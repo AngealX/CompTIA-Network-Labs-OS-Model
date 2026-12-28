@@ -21,3 +21,4 @@ In the drop down menu, under property,  I will need to go to scroll down the men
 
 <img width="411" height="485" alt="Screenshot 2026-12-27 at 6 33 50 PM" src="https://github.com/user-attachments/assets/c91ea0a4-73f3-4ca4-b30e-03f5c9a71964" />
 
+SIDE NOTE: you may notice the "machines" names are "Microsoft Hyper-V Network Adapter#3 Properties" in my screenshots; that's because The devices that are used in the lab are virtual machines using a virtual network adapter. On a physical machine, the adapter's name will differ because it will be a physical adapter that will be in use.
