@@ -35,3 +35,7 @@ Once  I get to the "driver file details" dialog box I can see the the specific s
 <img width="712" height="701" alt="Screenshot 2026-12-27 at 7 50 48 PM" src="https://github.com/user-attachments/assets/c3901a93-15d2-4852-bc9f-423fb56153ad" />
 
 <img width="712" height="701" alt="Screenshot 2026-12-27 at 7 51 14 PM" src="https://github.com/user-attachments/assets/63085359-8d6c-47d6-a53b-59ef86ec375f" />
+
+
+Next, I open my command prompt (running it as the administrator) and use 'Ipconfig/all' By executing the command, the network configuration of the device is displayed. The device’s IP address is displayed as 172.16.0.10, and the physical address (AKA MAC Address) is also displayed. The MAC Address is associated with the specific NIC. A MAC address is a unique hexadecimal combination that is used to identify the NIC. Different hardware vendors have different combinations on how these MAC addresses are compiled.
+<img width="868" height="528" alt="Screenshot 2026-12-27 at 7 58 57 PM" src="https://github.com/user-attachments/assets/4b482606-b1d3-4bf4-9b83-7b6ac681c4a2" />
