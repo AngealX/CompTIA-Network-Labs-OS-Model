@@ -11,3 +11,11 @@ Then I click on "Change adapter options"
 
 When "network connections" page/tab shows, I right-click on Ethernet, then go to the properties of the Ethernet
 <img width="1067" height="698" alt="Screenshot 2026-12-27 at 6 31 33 PM" src="https://github.com/user-attachments/assets/ded540f7-5c86-474d-bbb1-6b11e3eeea08" />
+
+Once I configure the Ethernet properties, I will  be in the Microsoft Hyper-V Network Adapter#3 Properties dialog box, click the Details tab
+<img width="437" height="485" alt="Screenshot 2026-12-27 at 6 32 48 PM" src="https://github.com/user-attachments/assets/93b5de67-0455-45ba-92fc-d4f69e437c77" />
+
+In the drop down menu, under property,  I will need to go to scroll down the menu to find "is connected", if the result shows "true" (Which is shown in the screenshot) it will tell us that the network adapter is connected to a network. The Physical layer of the OSI model will be used to initiate communication to other devices
+<img width="437" height="485" alt="Screenshot 2026-12-27 at 6 32 48 PM" src="https://github.com/user-attachments/assets/834144f6-681b-406d-ae74-3364ea66a15a" />
+<img width="411" height="485" alt="Screenshot 2026-12-27 at 6 33 50 PM" src="https://github.com/user-attachments/assets/c91ea0a4-73f3-4ca4-b30e-03f5c9a71964" />
+
