@@ -73,3 +73,6 @@ Used the 'ping 172.16.0.12' command to verify that it can communicate with anoth
 
 After running the command 'netstat -ps tcp', the different TCP connections to the VM  device are displayed, including the connections' statistics. The different ports that these TCP connections use are also displayed. This information can be used for troubleshooting and determining which remote devices are connected to the local device. TCP connections are connection-oriented, which means that it includes error checking.
 <img width="507" height="644" alt="Screenshot 2026-12-27 at 8 44 03 PM" src="https://github.com/user-attachments/assets/7ec09229-6f3a-45f0-b36d-8cb4a13bdc1f" />
+
+If were to open a web browser application, like the Microsoft Edge browser, a new TCP connection would be established, as shown from the output after the command was executed. Notice that a connection to the Internet was established using the TCP protocol on port 443. The Transport layer uses the TCP protocol to establish a connection.
+<img width="424" height="539" alt="Screenshot 2026-12-27 at 8 54 33 PM" src="https://github.com/user-attachments/assets/ed7f2293-6615-48d0-92c5-8ffb2cbdeab5" />
