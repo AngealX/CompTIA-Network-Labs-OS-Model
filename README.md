@@ -2,7 +2,7 @@
 Hands-on CompTIA Network+ home lab series documenting my transition from theory to practical implementation. Starting with applied OSI model packet analysis and layered troubleshooting, with ongoing labs in routing, switching, and network security. All done on a VM (specifically VirtualBox, utilizing Windows 10 OS)
 
 <h3>Part 1: Identifying the Network Components Associated with the Physical layer</h3>
-
+---------------------------------------------------------------------------------------
 
 First, I open "Open Network and Internet settings"
 <img width="841" height="703" alt="Screenshot 2026-12-27 at 6 58 50 PM" src="https://github.com/user-attachments/assets/7e7edb8a-1fb4-420f-b452-75858d5c78d5" />
@@ -22,7 +22,7 @@ In the drop down menu, under property,  I will need to go to scroll down the men
 <img width="411" height="485" alt="Screenshot 2026-12-27 at 6 33 50 PM" src="https://github.com/user-attachments/assets/c91ea0a4-73f3-4ca4-b30e-03f5c9a71964" />
 
 SIDE NOTE: you may notice the "machines" names are "Microsoft Hyper-V Network Adapter#3 Properties" in my screenshots; that's because The devices that are used in my labs are virtual machines using a virtual network adapter. On a physical machine, the adapter's name will differ because it will be a physical adapter that will be in use.
-
+------------------------------------------------------------------------------------------
 
 <h3>Part2: Identifying the Data-Link Components of the OSI Model</h3>
 
@@ -35,7 +35,6 @@ Once  I get to the "driver file details" dialog box I can see the the specific s
 <img width="712" height="701" alt="Screenshot 2026-12-27 at 7 50 48 PM" src="https://github.com/user-attachments/assets/c3901a93-15d2-4852-bc9f-423fb56153ad" />
 
 <img width="712" height="701" alt="Screenshot 2026-12-27 at 7 51 14 PM" src="https://github.com/user-attachments/assets/63085359-8d6c-47d6-a53b-59ef86ec375f" />
-------------------------------------------------------------------------------------------
 
 Next, I open my command prompt (running it as the administrator) and use 'Ipconfig/all' By executing the command, the network configuration of the device is displayed. The device’s IP address is displayed as 172.16.0.10, and the physical address (AKA MAC Address) is also displayed. The MAC Address is associated with the specific NIC. A MAC address is a unique hexadecimal combination that is used to identify the NIC. Different hardware vendors have different combinations on how these MAC addresses are compiled.
 <img width="868" height="528" alt="Screenshot 2026-12-27 at 7 58 57 PM" src="https://github.com/user-attachments/assets/4b482606-b1d3-4bf4-9b83-7b6ac681c4a2" />
@@ -43,4 +42,5 @@ Next, I open my command prompt (running it as the administrator) and use 'Ipconf
 After using 'Ipconfig/all' I then use the command 'arp -a' in the same command line because The Address Resolution Protocol (ARP) resolves IP addresses to MAC addresses. To facilitate network communication, an IP address needs to be assigned to the network adapter. The IP address is then allocated to the MAC address, ensuring communication to other network devices. A MAC Address functions on the Data-link layer of the OSI model.
 
 <img width="465" height="341" alt="Screenshot 2026-12-27 at 8 08 05 PM" src="https://github.com/user-attachments/assets/0e069798-867a-4169-90b1-22f053ac80f6" />
-
+------------------------------------------------------------------------------------------
+<h3>Part3: Identifying the Components Associated with the Network Layer of the OSI Model</h3>
