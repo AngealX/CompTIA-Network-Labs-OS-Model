@@ -90,6 +90,7 @@ We can achieve this by simply opening the 'Task Manager'. The different processe
 <h3>What did I learn?</h3>
 From performing this home lab:
 Key Takeaways & Applied Concepts:
+
 • Physical Layer (Layer 1): Verified physical interfaces, cabling standards, and signaling components.
 
 • Data Link Layer (Layer 2): Mapped MAC addressing, switching logic, and frame-level delivery components.
