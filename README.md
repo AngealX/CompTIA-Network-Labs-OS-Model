@@ -76,3 +76,6 @@ After running the command 'netstat -ps tcp', the different TCP connections to th
 
 If were to open a web browser application, like the Microsoft Edge browser, a new TCP connection would be established, as shown from the output after the command was executed. Notice that a connection to the Internet was established using the TCP protocol on port 443. The Transport layer uses the TCP protocol to establish a connection.
 <img width="424" height="539" alt="Screenshot 2026-12-27 at 8 54 33 PM" src="https://github.com/user-attachments/assets/ed7f2293-6615-48d0-92c5-8ffb2cbdeab5" />
+
+Now when we run the command 'netstat -ps udp' we will notice that there are not any current UDP connections to the local device. The DHCP service uses the UDP protocol to connect to other devices utilizing ports 67 and 68.
+<img width="385" height="243" alt="Screenshot 2026-12-27 at 9 03 27 PM" src="https://github.com/user-attachments/assets/65d5f4ff-a4e5-4489-a62a-acec8bbe67d5" />
