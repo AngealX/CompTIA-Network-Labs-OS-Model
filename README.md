@@ -25,3 +25,8 @@ SIDE NOTE: you may notice the "machines" names are "Microsoft Hyper-V Network Ad
 
 
 <h3>Part2: Identifying the Data-Link Components of the OSI Model</h3>
+
+As we may know, the Data-link layer of the OSI model consists of two components: the LLC sublayer and the MAC sublayer. Networking components that are associated with this layer are MAC addresses and network drivers. In this part, I will show/identify every component that is associated with the Data Link layer
+
+First I click on Status while still in the ethernet setttings, then selecting change adapter options.
+<img width="841" height="703" alt="Screenshot 2026-12-27 at 7 41 31 PM" src="https://github.com/user-attachments/assets/dfd723a0-ff81-4ffa-a2d5-4af617e257fc" />
