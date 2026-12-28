@@ -66,7 +66,7 @@ Using the route command to create a persistent route to the different subnets en
 Using the 'route print' command to display the routing table of the device. After configuring the network adapter with an IP address, the Network layer will facilitate the communication to the newly allocated subnet by inspecting the packets' headers to ensure they are routed to the correct destination.
 <img width="760" height="646" alt="Screenshot 2026-12-27 at 8 32 00 PM" src="https://github.com/user-attachments/assets/0960bfa6-ebdb-4faa-b702-b32f75b01c6b" />
 
-used the 'ping 172.16.0.12' command to verify that it can communicate with another IP address on the same subnet.
+Used the 'ping 172.16.0.12' command to verify that it can communicate with another IP address on the same subnet.
 <img width="536" height="327" alt="Screenshot 2026-12-27 at 8 36 18 PM" src="https://github.com/user-attachments/assets/af1ac9bf-9689-4af1-a31b-633581259441" />
-
+------------------------------------------------------------------------------------------
 
