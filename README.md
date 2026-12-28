@@ -50,12 +50,21 @@ After using 'Ipconfig/all' I then use the command 'arp -a' in the same command l
 
 The network components that are associated with the Network layer of the OSI model consists of the following:
 
-IP address
+- IP address
 
-Subnet mask
+- Subnet mask
 
-Default gateway
+- Default gateway
 
-Routing information
+- Routing information
+
+After looking back at the information from using 'Ipconfig/all' in the command line earlier.he output of the command, the IP address, subnet mask, and default gateway is displayed. These are core components of the Network layer.
+
+Using the route command to create a persistent route to the different subnets enabling communication across different subnets through the router.
+<img width="760" height="404" alt="Screenshot 2026-12-27 at 8 29 22 PM" src="https://github.com/user-attachments/assets/fb407302-d49a-4c93-b4b0-e46683f58008" />
+
+using the 'route print' command to display the routing table of the device. After configuring the network adapter with an IP address, the Network layer will facilitate the communication to the newly allocated subnet by inspecting the packets' headers to ensure they are routed to the correct destination.
+<img width="760" height="646" alt="Screenshot 2026-12-27 at 8 32 00 PM" src="https://github.com/user-attachments/assets/0960bfa6-ebdb-4faa-b702-b32f75b01c6b" />
+
 
 
