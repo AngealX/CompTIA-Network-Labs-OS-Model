@@ -79,3 +79,9 @@ If were to open a web browser application, like the Microsoft Edge browser, a ne
 
 Now when we run the command 'netstat -ps udp' we will notice that there are not any current UDP connections to the local device. The DHCP service uses the UDP protocol to connect to other devices utilizing ports 67 and 68.
 <img width="385" height="243" alt="Screenshot 2026-12-27 at 9 03 27 PM" src="https://github.com/user-attachments/assets/65d5f4ff-a4e5-4489-a62a-acec8bbe67d5" />
+
+------------------------------------------------------------------------------------------
+<h3>Part 5: Identifying the Components Associated with the Application Layer of the OSI Model</h3>
+
+We can achieve this by simply opening the 'Task Manager'. The different processes running in the background that the Task Manager displays ensure that the end user can successfully launch applications 
+<img width="1051" height="702" alt="Screenshot 2026-12-27 at 9 11 49 PM" src="https://github.com/user-attachments/assets/8acefd40-657d-4bb5-9af9-294dea21185d" />
