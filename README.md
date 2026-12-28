@@ -85,3 +85,15 @@ Now when we run the command 'netstat -ps udp' we will notice that there are not 
 
 We can achieve this by simply opening the 'Task Manager'. The different processes running in the background that the Task Manager displays ensure that the end user can successfully launch applications 
 <img width="1051" height="702" alt="Screenshot 2026-12-27 at 9 11 49 PM" src="https://github.com/user-attachments/assets/8acefd40-657d-4bb5-9af9-294dea21185d" />
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+<h3>What did I learn?</h3>
+From performing this home lab:
+Key Takeaways & Applied Concepts:
+• Physical Layer (Layer 1): Verified physical interfaces, cabling standards, and signaling components.
+• Data Link Layer (Layer 2): Mapped MAC addressing, switching logic, and frame-level delivery components.
+• Network Layer (Layer 3): Isolated IP logical addressing, routing components, and packet-forwarding behavior.
+• Transport Layer (Layer 4): Analyzed TCP/UDP segmentation, port-level communication, and transport reliability mechanisms.
+• Application Layer (Layers 5–7): Validated host-level network services and end-user application protocols.
+• OSI vs. TCP/IP Architecture: Contrasted the 7-layer OSI troubleshooting model against the 4-layer TCP/IP production suite.
+• Encapsulation & Decapsulation: Traced how protocol headers and trailers are added down the stack (encapsulation) and stripped upon receipt (decapsulation).
