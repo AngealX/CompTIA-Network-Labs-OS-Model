@@ -91,9 +91,15 @@ We can achieve this by simply opening the 'Task Manager'. The different processe
 From performing this home lab:
 Key Takeaways & Applied Concepts:
 • Physical Layer (Layer 1): Verified physical interfaces, cabling standards, and signaling components.
+
 • Data Link Layer (Layer 2): Mapped MAC addressing, switching logic, and frame-level delivery components.
+
 • Network Layer (Layer 3): Isolated IP logical addressing, routing components, and packet-forwarding behavior.
+
 • Transport Layer (Layer 4): Analyzed TCP/UDP segmentation, port-level communication, and transport reliability mechanisms.
+
 • Application Layer (Layers 5–7): Validated host-level network services and end-user application protocols.
+
 • OSI vs. TCP/IP Architecture: Contrasted the 7-layer OSI troubleshooting model against the 4-layer TCP/IP production suite.
+
 • Encapsulation & Decapsulation: Traced how protocol headers and trailers are added down the stack (encapsulation) and stripped upon receipt (decapsulation).
