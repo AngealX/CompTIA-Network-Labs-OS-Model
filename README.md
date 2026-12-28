@@ -51,8 +51,11 @@ After using 'Ipconfig/all' I then use the command 'arp -a' in the same command l
 The network components that are associated with the Network layer of the OSI model consists of the following:
 
 IP address
+
 Subnet mask
+
 Default gateway
+
 Routing information
 
 
