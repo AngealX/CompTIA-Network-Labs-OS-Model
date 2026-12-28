@@ -68,5 +68,6 @@ Using the 'route print' command to display the routing table of the device. Afte
 
 Used the 'ping 172.16.0.12' command to verify that it can communicate with another IP address on the same subnet.
 <img width="536" height="327" alt="Screenshot 2026-12-27 at 8 36 18 PM" src="https://github.com/user-attachments/assets/af1ac9bf-9689-4af1-a31b-633581259441" />
+
 ------------------------------------------------------------------------------------------
 
