@@ -30,3 +30,8 @@ As we may know, the Data-link layer of the OSI model consists of two components:
 
 First I click on Status while still in the ethernet setttings, then selecting change adapter options.
 <img width="841" height="703" alt="Screenshot 2026-12-27 at 7 41 31 PM" src="https://github.com/user-attachments/assets/dfd723a0-ff81-4ffa-a2d5-4af617e257fc" />
+
+Once  I get to the "driver file details" dialog box I can see the the specific software driver is displayed for the network adapter. On a physical machine, these details will differ and display the Network Interface Card’s (NIC) manufacturer's driver. The network software driver facilitates the interaction between the hardware component and the operating system and forms part of the Data-link layer of the OSI model.
+<img width="712" height="701" alt="Screenshot 2026-12-27 at 7 50 48 PM" src="https://github.com/user-attachments/assets/c3901a93-15d2-4852-bc9f-423fb56153ad" />
+
+<img width="712" height="701" alt="Screenshot 2026-12-27 at 7 51 14 PM" src="https://github.com/user-attachments/assets/63085359-8d6c-47d6-a53b-59ef86ec375f" />
