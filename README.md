@@ -1,7 +1,7 @@
 # CompTIA-Network-Labs-OSI-Model
 Hands-on CompTIA Network+ home lab series documenting my transition from theory to practical implementation. Starting with applied OSI model packet analysis and layered troubleshooting, with ongoing labs in routing, switching, and network security.
 
-<h4>Part 1: Identify the Network Components Associated with the Physical layer</h4>
+<h3>Part 1: Identify the Network Components Associated with the Physical layer</h3>
 
 <h4>Checking to see if everything is working/connected</h4>
 First, I open "Open Network and Internet settings"
